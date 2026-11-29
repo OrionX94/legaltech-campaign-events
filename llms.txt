@@ -1,0 +1,19 @@
+# legaltech-campaign-events
+
+> Typed legal matter email delivery with open and bounce decisions.
+
+## What this repository proves
+
+User outcome: A compact typed workflow that turns delivery events into a visible matter follow-up decision.
+Use case: legal matter follow-up
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.send`
+
+Infrai capabilities used: email.send, email.event.list
+Runnable entry points: see README.md
+Verification sources: `src/campaign_service.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
